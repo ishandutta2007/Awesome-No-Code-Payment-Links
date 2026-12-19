@@ -1,6 +1,14 @@
-# Awesome-No-Code-Payment-Links
+![Awesome No-Code Payment Links](assets/banner.svg)
 
-## Top No-Code Payment Links Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🔗 Awesome-No-Code-Payment-Links
+
+## 🚀 Top No-Code Payment Links Ecosystem
 
 
 
@@ -28,95 +36,59 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [💳 SaaS/Hosted Platforms](#-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global **payment links** market is estimated at **~$8.4 billion** (2025, ~12.8% CAGR), sitting within the broader **$29B–$48B+ payment gateway & hosted checkout** ecosystem where hosted solutions capture over **50%** of market share. The sector is **moderately concentrated with winner-take-most dynamics** at the top—led by global card/wallet giants like Stripe, PayPal, and Square—while remaining **regionally fragmented** across local rails (e.g., Razorpay/UPI in India, Paystack in Africa, Mollie in Europe) and specialized Merchant-of-Record (MoR) platforms.
 
-- [Disclaimer](#disclaimer)
+## 💳 SaaS/Hosted Platforms
 
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[Stripe Payment Links](https://stripe.com/payment-links)**  
-
-  **No-code payment URLs, buttons, or QR codes** that open a Stripe-hosted checkout page . **Supported methods**: **20+ payment methods** including credit/debit cards and digital wallets like Apple Pay and Google Pay . **Customization**: custom colors, branding, store policies, contact info, QR codes, promo codes, cross-sells, and upsells . **Languages**: checkout pages available in **30+ languages**, auto-translated to the customer's browser preference . **Pricing**: **integrated into Stripe's pricing model**—no extra fee for using Payment Links on top of standard processing . **Best for**: businesses wanting no-code checkout with the broadest payment method coverage and Stripe's ecosystem.
-
-
-
-- **[PayPal.Me](https://www.paypal.com/paypalme)**  
-
-  **Simplest way to get paid via PayPal**—share a link (`PayPal.Me/yourname`) and anyone can pay without knowing your email or installing an app . **Amount specification**: append the amount to the link (e.g., `PayPal.Me/DiaRusso/25` for $25) and optionally a currency code (e.g., `/25AUD`) . **Free**: no fees to open a PayPal account or set up the link . **Critical limitations**: **one link per PayPal account**, **cannot be changed after creation**, and **cannot be deleted**—only deactivated . **Business accounts** can only accept goods and services payments . **Best for**: individuals and casual sellers wanting the absolute simplest way to request money via PayPal.
-
-
-
-- **[Square Payment Links](https://squareup.com/)**  
-
-  **Free to create**—no contracts, monthly fees, or start-up costs . **Pricing**: **2.9% + 30¢ per transaction** (new customers may see 3.3% + 30¢; Afterpay 6% + 30¢) . **Formats**: links, buy buttons, or QR codes . **Use cases**: sell items, collect donations (one-time or recurring), accept tips, sell subscriptions . **Customer experience**: no account or app needed—just name, email, and payment info . **Sharing**: paste links in emails/text/social, embed buttons on websites, print QR codes for in-store displays . **Best for**: SMBs wanting free payment links with simple checkout and no monthly fees.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Stripe Payment Links](https://stripe.com/payment-links)** | No-code payment URLs, buttons, or QR codes opening a Stripe-hosted checkout with 20+ payment methods and 30+ languages. | $0/mo + **2.9% + $0.30** per domestic card transaction | **Free forever** to create links; no monthly fee, pay-per-transaction; $10,000 cap on basic pay-what-you-want links. | **~$159B valuation** (Feb 2026 tender offer); ~$6.8B revenue (2025) |
+| **[PayPal.Me](https://www.paypal.com/paypalme)** | Shareable `PayPal.Me/yourname` link for instant payments without sharing email or installing an app. | $0/mo + **2.9% + fixed fee** (Goods & Services); free for domestic Friends & Family via balance/bank | **Free forever** to create 1 link per account (max 20 chars, permanent/non-editable); unverified accounts have send/withdraw caps. | **~$45B–$49B market cap** (2026); ~$33.17B revenue (2025) |
+| **[Square Payment Links](https://squareup.com/)** | Links, buy buttons, or QR codes for items, donations, tips, and subscriptions with no website required. | $0/mo + **3.3% + $0.30** per transaction (drops to **2.9% + $0.30** on Square Plus at $49/mo) | **Free forever** on Square Free ($0/mo); unlimited links & volume (custom rates above $250k/yr). | **~$12.6B gross profit outlook** (Block, Inc., Square parent) |
+| **[Mollie Payment Links](https://www.mollie.com/)** | Shareable URLs for one-off or reusable checkouts with European local payment methods (iDEAL, SEPA, Klarna). | $0/mo + **1.80% + €0.25** (EU consumer cards); €20/mo+ only for POS hardware tiers | **Free forever** pay-as-you-go online tier; unlimited payment links, pay only per successful transaction. | **$6.5B valuation** (Series C); ~$110M–$210M+ est. annual revenue |
+| **[Razorpay Payment Links](https://razorpay.com/)** | Dashboard/API payment links for India & SEA supporting UPI, cards, NetBanking, partial payments, and SMS reminders. | ₹0/mo + **2% + 18% GST** per domestic transaction | **Free forever** setup & ₹0 AMC; new merchants get **90-day 0% platform fee** promo up to **₹5,00,000** cumulative volume. | **~$5B–$6B IPO target valuation** ($7.5B peak); ~₹3,783 Cr (~$440M) FY25 revenue |
+| **[GoCardless](https://gocardless.com/)** | Bank-to-bank Direct Debit and Pay by Bank (UK Faster Payments, SEPA Instant) via Hosted Payment Pages. | Pay-per-transaction on Standard tier (e.g., **0.15% + £0.05** or **£0.85** fixed on enterprise frameworks) | **No permanent free tier** for live payments; **free developer sandbox** for testing, live transactions require a paid tier. | **~$1.1B–$1.2B** (€1.05B acquisition by Mollie, Dec 2025); ~$201M (£160.9M) FY25 revenue |
+| **[Paystack Payment Pages](https://paystack.com/)** | Shareable one-time, subscription, and product payment pages for Africa (Nigeria, Ghana, Kenya, South Africa). | $0/mo + **1.5% + ₦100** local in Nigeria (₦100 waived under ₦2,500; capped at ₦2,000) | **Free forever** setup & dashboard; Starter (unregistered) businesses have lifetime/single-transaction caps until KYC upgrade. | **$200M+** (acquired by Stripe, Oct 2020) |
+| **[Gumroad](https://gumroad.com/)** | Creator storefront & checkout links acting as Merchant of Record (MoR) for digital products and memberships. | $0/mo + **10% + $0.50** per direct sale (+ card processing); **30%** on Discover marketplace | **Free forever** to list & sell ($0/mo); fee drops to 5% + $0.50 after $20k/mo in sales; $10–$100 minimum payout threshold. | **~$100M** historical private valuation; ~$17.8M revenue (2025) |
+| **[ThriveCart](https://thrivecart.com/)** | Checkout & funnel platform for course creators with upsells, order bumps, A/B testing, and 0% platform transaction fees. | **$47/mo** (or $37/mo billed annually at $444/yr); legacy **$495 lifetime** license | **No permanent free tier**; **30-day free trial** with full access to checkout builder and Academy Starter (100 GB storage). | **$35M Series A raised**; est. $10M+ ARR ($2B–$8B+ cumulative GMV) |
+| **[Lemon Squeezy](https://www.lemonsqueezy.com/)** | Merchant of Record platform (acquired by Stripe; **sunsetting March 31, 2027**—migration only). | $0/mo + **5% + $0.50** per transaction (+ international/payout surcharges) | **Free forever** to set up ($0/mo); **new sign-ups closed Nov 16, 2026**, existing stores must migrate before March 31, 2027. | **Undisclosed** (acquired by Stripe, 2024) |
 
 
 
-- **[Gumroad](https://gumroad.com/)**  
+## 🛠️ Open-Source GitHub Projects
 
-  **Creator platform with built-in checkout**—product pages double as payment links. **Merchant of Record (MoR)** since 2025—handles tax collection and remittance worldwide . **Use case**: selling digital products, memberships, and physical goods. **Landing page integration**: point external landing pages (e.g., Replo) at Gumroad checkout links for better conversion while Gumroad handles payments and fulfillment . **Best for**: creators wanting a marketplace + checkout in one—accepting MoR tax handling.
+- **[Hyperswitch](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+  **Open-source payments switch & composable checkout** (Rust, Apache 2.0)—orchestrates multiple payment processors (Stripe, Adyen, PayPal, etc.) with APIs and **hosted checkout experiences** on your own infrastructure.
 
+- **[Polar](https://github.com/polarsource/polar)** [![GitHub stars](https://img.shields.io/github/stars/polarsource/polar?style=social&color=white)](https://github.com/polarsource/polar/stargazers)  
+  **Open-source Merchant of Record & billing platform** (Python/TypeScript, Apache 2.0)—built for developers and creators with **hosted checkout links**, product pages, subscriptions, and customer portals.
 
+- **[BTCPay Server](https://github.com/btcpayserver/btcpayserver)** [![GitHub stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=social&color=white)](https://github.com/btcpayserver/btcpayserver/stargazers)  
+  **Self-hosted Bitcoin & Lightning payment processor** (C#/.NET, MIT)—natively includes **hosted payment pages, payment links, invoicing, crowdfunding, and POS apps** with zero intermediary fees.
 
-- **[Lemon Squeezy](https://www.lemonsqueezy.com/)**  
+- **[FOSSBilling](https://github.com/FOSSBilling/FOSSBilling)** [![GitHub stars](https://img.shields.io/github/stars/FOSSBilling/FOSSBilling?style=social&color=white)](https://github.com/FOSSBilling/FOSSBilling/stargazers)  
+  **Free & open-source billing and client management** (PHP, Apache 2.0)—supports **hosted invoice/payment links** and multiple payment gateways for hosting, SaaS, and digital services.
 
-  **Merchant of Record platform** acquired by Stripe in 2024 . **Critical status**: **stops processing payments on March 31, 2027**—migration is required . **Fee comparison**: on a $20 international subscription, Lemon Squeezy nets **$17.92**—less than Stripe Hong Kong's full stack ($18.21) and MoR competitors like Paddle ($18.50) and Dodo Payments ($18.82–$18.84) . **Best for**: **migration planning only**—do not adopt for new deployments.
+- **[Bitcart](https://github.com/bitcart/bitcart)** [![GitHub stars](https://img.shields.io/github/stars/bitcart/bitcart?style=social&color=white)](https://github.com/bitcart/bitcart/stargazers)  
+  **Self-hosted multi-crypto payment processor** (Python/FastAPI, MIT)—generates automated invoices and **hosted checkout links** for BTC, ETH, USDT, and more.
 
+- **[Zoneless](https://github.com/zonelessdev/zoneless)** [![GitHub stars](https://img.shields.io/github/stars/zonelessdev/zoneless?style=social&color=white)](https://github.com/zonelessdev/zoneless/stargazers)  
+  **Open-source Stripe alternative for stablecoins** (Apache 2.0)—**Payment Links**, hosted checkout, subscriptions, marketplace accounts, and payouts in **USDC** from infrastructure you control. **Stripe-compatible API** with Node, Python, and PHP SDKs; production-proven for PromptBase (500,000+ users).
 
-
-- **[Paystack Payment Pages](https://paystack.com/)**  
-
-  **Simple payment forms accessible via shareable links**—no website or integration required . **Link types**: **One-time Payment Page** (fixed or customer-entered amount), **Subscription Payment Page** (recurring), and **Product Payment Page** (sell a single product from inventory) . **Intervals**: hourly, daily, weekly, monthly, quarterly, biannually, annually—with **Invoice Limit** to cap charges . **Advanced options**: custom links, redirect after payment, custom success messages, split payments with subaccounts, collect additional info (ID numbers, addresses), pre-fill fields . **Best for**: businesses in Africa (Nigeria, Ghana, Kenya, South Africa) wanting simple payment pages with local payment methods.
-
-
-
-- **[Razorpay Payment Links](https://razorpay.com/)**  
-
-  **Create and share payment links** via Dashboard or API—no website or app needed . **Supported regions**: India, Malaysia, Singapore, United States . **Features**: expiry dates, **partial payments** with configurable first installment, automated SMS reminders, webhook notifications, and API integration with order management systems . **Payment methods**: Card, UPI, NetBanking, Wallet, EMI, Pay Later, Bank Transfer . **International payments**: supported in multiple currencies with **Address Verification System (AVS)** for fraud prevention . **Best for**: businesses operating in India and Southeast Asia wanting local payment methods with partial payment support.
-
-
-
-- **[Mollie Payment Links](https://www.mollie.com/)**  
-
-  **Shareable URLs opening a Mollie-hosted checkout**—no website or integration required . **Two key settings**: **Usage** (One-off or Reusable) and **Amount** (Fixed or Customer sets the price) . **Flexibility**: one-off links for quotes/deposits/invoices; reusable links for donations/memberships/classes . **API features**: webhook notifications, line items (required for Klarna), and `sequenceType: first` to establish a recurring mandate . **Customization**: expiry dates, redirect URLs, allowed payment methods, customer-set price with minimum . **Best for**: European businesses wanting flexible payment links with local payment methods (iDEAL, SEPA, Klarna).
-
-
-
-- **[GoCardless](https://gocardless.com/)**  
-
-  **Bank payments specialist**—Direct Debit and Pay by Bank, not card-based payment links . **Payment types**: One-off Direct Debit, Instalments, Pay by Bank (UK Faster Payments, SEPA Instant) . **Integration**: **Hosted Payment Pages** (minimal effort, GoCardless-hosted), **Components** (embedded JS library), or **Custom Payment Pages** (full control) . **Best for**: businesses wanting recurring collections via bank debit without card fees—especially UK/EU subscriptions and invoices.
-
-
-
-- **[ThriveCart](https://thrivecart.com/)**  
-
-  **Checkout platform for course creators and digital sellers**—not a simple payment link tool, but includes checkout links as part of its funnel builder . **Checkout styles**: single-step, modal, two-step, embeddable . **Features**: upsells, bumps, coupons, A/B testing of checkout layouts, lead collection even on failed sales, 100+ countries . **Best for**: creators and marketers wanting high-converting checkouts with built-in upsells and funnel tools—not just a bare payment link.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Zoneless](https://github.com/zonelessdev/zoneless)**  
-
-  **Open-source Stripe alternative for stablecoins** (Apache 2.0)—**Payment Links**, hosted checkout, subscriptions, marketplace accounts, and payouts in **USDC** from infrastructure you control . **Stripe-compatible API**: familiar resources—Checkout Sessions, Payment Links, Customers, Products, Subscriptions, Accounts, Transfers, Payouts—following Stripe's object shapes, webhook patterns, and idempotency model . **SDKs**: Node, Python, and PHP with Stripe-like shapes . **Production-proven**: built for PromptBase (500,000+ users) and runs its seller payout infrastructure . **Quick start**: `docker compose up -d`, open `localhost/setup` to create platform account and API key . **Best for**: marketplaces and platforms wanting stablecoin payments with Payment Links and a familiar Stripe-style API—no middlemen, no fees.
-
-
-
-- **[Bitsopay](https://pypi.org/project/bitsopay/)**  
-
-  **Open-source UPI payment link and QR code generator** (Python 3.11+)—turns a UPI ID and amount into a **tamper-proof payment link** or QR code **without a payment gateway** . **Three link types**: short links with SQLite history (UPI ID and amount stay on your server), database-free short links (amount and expiry encrypted/signed in URL), and signed links (HMAC-SHA256 with expiry) . **Critical caveat**: **never sees or moves money** and **cannot detect payment**—you confirm in your bank/UPI app and record with `mark_paid` . **Zero fees, no API keys, no KYC** with a third party . **Security**: links cannot be edited or guessed, constant-time secret comparison, no third-party requests, admin API throttled . **Best for**: Indian merchants wanting zero-fee UPI payment links without a gateway—accepting manual payment confirmation.
+- **[Bitsopay](https://pypi.org/project/bitsopay/)** *(PyPI)*  
+  **Open-source UPI payment link and QR code generator** (Python 3.11+)—turns a UPI ID and amount into a **tamper-proof payment link** or QR code **without a payment gateway**. **Critical caveat**: **never sees or moves money** and **cannot detect payment**—you confirm in your bank/UPI app and record with `mark_paid`. **Zero fees, no API keys, no KYC**.
 
 
 
@@ -132,7 +104,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -150,7 +122,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -168,9 +140,17 @@ Star the repo if you find it useful!
 
 
 
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-No-Code-Payment-Links&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-No-Code-Payment-Links&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-No-Code-Payment-Links**! 🙏 If you found this curated list helpful, please consider **starring** ⭐, **forking** 🍴, and **sharing** 📢 this repository with others.
+
+If you'd like to support ongoing curation and maintenance, you can [☕ Buy Me a Coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007).
+
 ---
-
-
 
 **Made for freelancers, small business owners, and developers evaluating no-code payment link and hosted checkout infrastructure.**  
 
