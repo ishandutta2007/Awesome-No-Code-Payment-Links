@@ -69,22 +69,22 @@ The global **payment links** market is estimated at **~$8.4 billion** (2025, ~12
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Hyperswitch](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+- **[Hyperswitch](https://github.com/juspay/hyperswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
   **Open-source payments switch & composable checkout** (Rust, Apache 2.0)—orchestrates multiple payment processors (Stripe, Adyen, PayPal, etc.) with APIs and **hosted checkout experiences** on your own infrastructure.
 
-- **[Polar](https://github.com/polarsource/polar)** [![GitHub stars](https://img.shields.io/github/stars/polarsource/polar?style=social&color=white)](https://github.com/polarsource/polar/stargazers)  
+- **[Polar](https://github.com/polarsource/polar)** [![GitHub_Stars](https://img.shields.io/github/stars/polarsource/polar?style=social&color=white)](https://github.com/polarsource/polar/stargazers)  
   **Open-source Merchant of Record & billing platform** (Python/TypeScript, Apache 2.0)—built for developers and creators with **hosted checkout links**, product pages, subscriptions, and customer portals.
 
-- **[BTCPay Server](https://github.com/btcpayserver/btcpayserver)** [![GitHub stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=social&color=white)](https://github.com/btcpayserver/btcpayserver/stargazers)  
+- **[BTCPay Server](https://github.com/btcpayserver/btcpayserver)** [![GitHub_Stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=social&color=white)](https://github.com/btcpayserver/btcpayserver/stargazers)  
   **Self-hosted Bitcoin & Lightning payment processor** (C#/.NET, MIT)—natively includes **hosted payment pages, payment links, invoicing, crowdfunding, and POS apps** with zero intermediary fees.
 
-- **[FOSSBilling](https://github.com/FOSSBilling/FOSSBilling)** [![GitHub stars](https://img.shields.io/github/stars/FOSSBilling/FOSSBilling?style=social&color=white)](https://github.com/FOSSBilling/FOSSBilling/stargazers)  
+- **[FOSSBilling](https://github.com/FOSSBilling/FOSSBilling)** [![GitHub_Stars](https://img.shields.io/github/stars/FOSSBilling/FOSSBilling?style=social&color=white)](https://github.com/FOSSBilling/FOSSBilling/stargazers)  
   **Free & open-source billing and client management** (PHP, Apache 2.0)—supports **hosted invoice/payment links** and multiple payment gateways for hosting, SaaS, and digital services.
 
-- **[Bitcart](https://github.com/bitcart/bitcart)** [![GitHub stars](https://img.shields.io/github/stars/bitcart/bitcart?style=social&color=white)](https://github.com/bitcart/bitcart/stargazers)  
+- **[Bitcart](https://github.com/bitcart/bitcart)** [![GitHub_Stars](https://img.shields.io/github/stars/bitcart/bitcart?style=social&color=white)](https://github.com/bitcart/bitcart/stargazers)  
   **Self-hosted multi-crypto payment processor** (Python/FastAPI, MIT)—generates automated invoices and **hosted checkout links** for BTC, ETH, USDT, and more.
 
-- **[Zoneless](https://github.com/zonelessdev/zoneless)** [![GitHub stars](https://img.shields.io/github/stars/zonelessdev/zoneless?style=social&color=white)](https://github.com/zonelessdev/zoneless/stargazers)  
+- **[Zoneless](https://github.com/zonelessdev/zoneless)** [![GitHub_Stars](https://img.shields.io/github/stars/zonelessdev/zoneless?style=social&color=white)](https://github.com/zonelessdev/zoneless/stargazers)  
   **Open-source Stripe alternative for stablecoins** (Apache 2.0)—**Payment Links**, hosted checkout, subscriptions, marketplace accounts, and payouts in **USDC** from infrastructure you control. **Stripe-compatible API** with Node, Python, and PHP SDKs; production-proven for PromptBase (500,000+ users).
 
 - **[Bitsopay](https://pypi.org/project/bitsopay/)** *(PyPI)*  
